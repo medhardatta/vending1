@@ -34,12 +34,10 @@ vending1/
 - Used Xilinx Vivado for project development.
 - Included schematic documentation.
 - Recorded a demonstration video of the project.
-
+   
 ## 🎥 Project Demonstration
 
-Watch the project demonstration video:
-
-[▶️ Click here to watch the Vending Machine Demo](Vending1_video.mp4)
+[▶️ Watch Vending Machine Demo](Vending1_video.mp4)
 
 ## 🚀 How to Run the Project
 
